@@ -10,6 +10,7 @@ API REST de práctica: una billetera virtual (usuarios, cuentas, transferencias 
 - **Explicá cada cambio** al terminar: qué hace, por qué se hizo así y qué alternativa se descartó. Si aparece un concepto nuevo (inyección de dependencias, DbContext, middleware...), explicalo con palabras simples.
 - **No toques archivos fuera de la tarea.** Si ves algo para mejorar en otro lado, avisá en el mensaje; no lo cambies.
 - **Ante una duda de diseño, preguntá** en vez de decidir solo. Las decisiones importantes se anotan en `DECISIONES.md`.
+- **Ignorá por completo `Plan_Proyecto_Billetera.md`:** no lo leas, no lo sigas y no lo uses como referencia. Las tareas las pide el dueño en cada sesión.
 
 ## Convenciones de código
 
